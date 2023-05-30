@@ -1,4 +1,4 @@
-# PynAnbi documentation
+# PynAbi documentation
 
 PynAbi exports directly some classes and functions, but has many submodules too:
 
