@@ -30,6 +30,10 @@ Xe = Atom.of("Xe") # -> Z = 54, pseudo at "Xe.psp8"
 
 # AtomBasis
 
+```python
+from pynabi.crystal import AtomBasis
+```
+
 ## constructor
 
 ```python
@@ -61,6 +65,9 @@ Static method to create an atom basis with only one atom in the origin.
 
 # Lattice
 
+```python
+from pynabi.crystal import Lattice
+```
 
 ## fromAngles
 
@@ -87,14 +94,14 @@ For some common lattices (listed below), static methods are available to define 
  - ORC, ORCC: from lattice constants (a,b,c) as `Vec3D | Pos3D`
 
 
-# Helper functions
+# Common crystals
 
 For many common crystals, helper functions that define lattice and atom basis are available. Depending on the crystal, they take one or two atoms as arguments + the dimensions. The crystals are the following (except for HCP, the function name is `<crystal>Like`):
  
  - CsCl
  - RockSalt
  - Fluorite
- - Zincblende
+ - ZincBlende
  - Wurtzite
  - NiAs
  - HCP
