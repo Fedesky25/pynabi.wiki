@@ -96,7 +96,11 @@ Define manually the  k points in terms of reciprocal space primitive translation
 # Path
 
 ```python
-def path(divisions: int|tuple[int,...], points: str|iter[str|Vec3D]]], pointSet: CriticalPointsOf|dict[str,Vec3D]] = {}) -> KSpaceDefinition
+def path(
+    divisions: int|tuple[int,...], 
+    points: str|iter[str|Vec3D]]], 
+    pointSet: CriticalPointsOf|dict[str,Vec3D]] = {}
+) -> KSpaceDefinition
 ```
 
 Rely on `points` to set up a band structure calculation along different lines (allowed only for `iscf == -2`).
