@@ -1,6 +1,6 @@
 Page navigation
  - pynabi
- - crystal
+ - [crystal](/crystal)
  - kspace
  - calculation
  - units
