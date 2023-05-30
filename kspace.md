@@ -85,7 +85,7 @@ ABINIT will automatically generate a large set of possible k point grids, and se
 
 > This procedure can be time-consuming. It is worth doing it once for a given unit cell and set of symmetries, but not use this procedure by default. The best is then to have `AbOut(<prefix>).KPointsSets(True)`, in order to get a detailed analysis of the set of grids.
 
-## Manual
+# Manual
 
 ```python
 def manual(*points: _V, normalize: float = 1.0) -> KSpaceDefinition
@@ -93,7 +93,7 @@ def manual(*points: _V, normalize: float = 1.0) -> KSpaceDefinition
 
 Define manually the  k points in terms of reciprocal space primitive translations (**not** in cartesian coordinates). One can additionally define a normalization factor `normalize` greater than 1, that divides each vector.
 
-## Path
+# Path
 
 ```python
 def path(divisions: int|tuple[int,...], points: str|iter[str|Vec3D]]], pointSet: CriticalPointsOf|dict[str,Vec3D]] = {}) -> KSpaceDefinition
