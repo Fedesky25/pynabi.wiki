@@ -1,15 +1,13 @@
-# Crystal
+# Atom
 
-## Atom
-
-### constructor
+## constructor
 
 Constructs an atom from its atomic number `Z` and name of the pseudopotential file name
 
-## AtomBasis
+# AtomBasis
 
 
-## Lattice
+# Lattice
 
 
-## Helper functions
+# Helper functions
